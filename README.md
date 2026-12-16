@@ -48,40 +48,7 @@
 
 </div>
 
----
 
-## 📑 Official Documentation PDF
-
-Download the complete high-resolution platform architectural presentation, facilities breakdown, and operational reference guide:
-
-<div align="center">
-  <table style="border: 1px solid #e2e8f0; border-radius: 12px; background: #f8fafc; padding: 18px 24px; max-width: 760px; margin: 12px auto;">
-    <tr>
-      <td align="center" width="80">
-        <a href="./public/assets/aistudio/Workshop_888_a9d2adb7.pdf">
-          <img src="./ws_admin/images/workshop-logo.png" alt="PDF Document" width="60" />
-        </a>
-      </td>
-      <td align="left" style="padding-left: 16px;">
-        <h3 style="margin: 0 0 4px; font-size: 16px; color: #0f172a;">
-          <a href="./public/assets/aistudio/Workshop_888_a9d2adb7.pdf" style="text-decoration: none; color: #0284c7;">
-            Workshop 888: High-Speed Framework for Web Applications, SaaS &amp; Modern Software (PDF)
-          </a>
-        </h3>
-        <p style="margin: 0 0 8px; font-size: 13px; color: #475569;">
-          Includes full platform architecture matrix, interactive facilities showcase, 6-engine SQL Studio guides, App Studio subdomain routing, and polyglot hosting blueprints.
-        </p>
-        <a href="./public/assets/aistudio/Workshop_888_a9d2adb7.pdf" class="btn" style="display: inline-block; padding: 6px 14px; background: #0f172a; color: #ffffff; border-radius: 6px; font-size: 12px; font-weight: 600; text-decoration: none;">
-          ⬇️ Download Documentation PDF (4.3 MB)
-        </a>
-        &nbsp;&nbsp;
-        <a href="https://github.com/biswakosh/Workshop" style="font-size: 12.5px; color: #0284c7; font-weight: 600; text-decoration: none;">
-          View on GitHub &rarr;
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
 
 ---
 
